@@ -1,0 +1,4 @@
+interface:
+  display_name: "手势全息特效跟踪"
+  short_description: "逐帧跟踪双手关键点，生成精准对位的全息手势窗口特效"
+  default_prompt: "Use $hand-gesture-hologram-fx to track hand gestures and create a spatially aligned hologram effect."
